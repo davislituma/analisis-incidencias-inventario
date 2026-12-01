@@ -16,7 +16,6 @@ Las incidencias en la distribución (faltantes, sobrantes, productos de fecha co
 - Corrección de cantidades fraccionarias mal registradas.
 - Comparación por ruta y tipo de incidencia.
 - Presentación ejecutiva de 12 diapositivas.
-- **Hallazgo clave:** un aumento marcado de reclamos por productos de fecha corta en una de las rutas.
 
 ## Sobre este repositorio
 
